@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets — never commit (use repo root .env locally only)
+.env
+.env.*
+
+# Local FAISS index (rebuild after clone)
+backend/data/*.faiss
+backend/data/metadata.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# S7 sample docs: keep .md/.txt in repo; omit large binaries and personal uploads
+resources/S7/documents/*.pdf
+resources/S7/documents/*.docx
